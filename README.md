@@ -1,7 +1,7 @@
 # christmas-surprise-card
 # 🎄 Christmas Surprise Card
 
-An interactive Christmas surprise card website featuring festive animations, falling snow, a gift-opening experience and a personalised Christmas greeting.
+An interactive Christmas surprise card website featuring festive animations, falling snow, a gift-opening experience and a personalised Christmas greeting. Made as a gift to a special person.
 
 ## ✨ Features
 
@@ -18,19 +18,6 @@ An interactive Christmas surprise card website featuring festive animations, fal
 - CSS3
 - JavaScript
 
-## 🚀 Getting Started
-
-To run this project locally:
-
-1. Clone the repository:
-   ```bash
-   git clone YOUR_REPOSITORY_URL
-   ```
-2. Open the project folder.
-3. Open `index.html` in your browser.
-
-No additional dependencies or installations are required.
-
 ## 🎁 What I Built
 
 I built this project as an interactive Christmas greeting experience. Instead of a traditional static Christmas card, visitors can open a virtual gift to reveal a special Christmas message.
@@ -43,5 +30,5 @@ I built this project as an interactive Christmas greeting experience. Instead of
 - Manipulating HTML elements with JavaScript.
 
 ## 👨‍💻 Author
-
+My name is miles and i am a young software developer and i created this project as a way to test my skills.
 Built with ❤️ for Crescent Hack Club.
