@@ -1,34 +1,38 @@
-# christmas-surprise-card
-# 🎄 Christmas Surprise Card
 
-An interactive Christmas surprise card website featuring festive animations, falling snow, a gift-opening experience and a personalised Christmas greeting. Made as a gift to a special person.
+# Christmas Surprise for Amanda 🎄
 
-## ✨ Features
+## What is this project?
 
-- Festive Christmas-themed design.
-- Animated falling snow effect.
-- Interactive gift-opening experience.
-- Personalised Christmas greeting.
-- Smooth transitions between screens.
-- Responsive layout for different screen sizes.
+This is a small interactive Christmas surprise website. It has three screens that take the visitor through a simple experience: a welcome screen, a gift-opening screen, and a personal Christmas message.
 
-## 🛠️ Technologies Used
+The website includes falling snow, animations, and a Christmas-themed design.
 
-- HTML5
-- CSS3
-- JavaScript
+## Who is it for and why did I make it?
 
-## 🎁 What I Built
+I made this project especially for Amanda.
 
-I built this project as an interactive Christmas greeting experience. Instead of a traditional static Christmas card, visitors can open a virtual gift to reveal a special Christmas message.
+I wanted to create something different from an ordinary Christmas greeting. Instead of just sending a message, I wanted to make a little interactive experience that would make Amanda feel appreciated and special during the Christmas season.
 
-## 📚 What I Learned
+The idea was to give her a surprise that she could open and enjoy.
 
-- Creating interactive experiences with JavaScript.
-- Using CSS animations and transitions.
-- Building responsive web layouts.
-- Manipulating HTML elements with JavaScript.
+## How I built it
 
-## 👨‍💻 Author
-My name is miles and i am a young software developer and i created this project as a way to test my skills.
-Built with ❤️ for Crescent Hack Club.
+I used:
+
+- HTML to structure the three screens.
+- CSS to create the Christmas design, animations, and falling snow.
+- JavaScript to handle the screen transitions, gift interaction, and snow effects.
+
+## What was tricky to build?
+
+One of the tricky parts was making the three screens work together without showing multiple screens at once.
+
+I also had to make the animations work smoothly, especially the bouncing gift, fading screen transitions, and falling snow effect.
+
+Another thing I worked on was making the experience simple enough for someone to understand without needing instructions.
+
+## Final thoughts
+
+This project helped me practise HTML, CSS, and JavaScript while creating something personal for someone I know.
+
+It was a fun way to combine programming with creativity and make a Christmas surprise that has a personal meaning.
